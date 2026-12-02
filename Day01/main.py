@@ -4,7 +4,7 @@ with open ("input.txt", "r") as f:
         l = line.strip()
         lines[i] = int(l)
 
-
+ 
 if __name__ == "__main__":
     last = -1
     count_numbers = []
